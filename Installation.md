@@ -1,5 +1,3 @@
-Install
-===========
 ## Windows
 Right click the `windows_install.bat` file and run as admin.
 This will copy the two folders to a new directory in your %AppData% path.
