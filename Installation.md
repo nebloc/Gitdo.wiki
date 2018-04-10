@@ -1,3 +1,5 @@
+[Download](https://github.com/nebloc/Gitdo/releases) and unzip the latest release, or clone the repository and follow the [build guide](Building)
+
 ## Windows
 Right click the `windows_install.bat` file and run as admin.
 This will copy the two folders to a new directory in your %AppData% path.
@@ -12,5 +14,3 @@ The gitdo executable will be moved to the directory `/usr/local/bin` to be in yo
 
 ## Notice
 The gito directory created is where plugins will be found and ran, so new ones should be placed in their own folder (used as the name) inside the plugins directory. The hooks folder contains the necessary git hooks to run the gitdo commands at different times in the lifecycle. These can be ammended if you wish to add more hook options, just be aware of what gitdo does as to not cause a conflict.
-
-
