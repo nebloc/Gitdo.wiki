@@ -41,3 +41,26 @@ The goal of this function is to provide a unique ID for Gitdo to add back in to 
 The argument can then be converted to JSON in the script (i.e. `json.loads(sys.argv[1])` in Python 3), to be used to give more information to the task manager. This is because in Trello, there is no way of reserving an ID, and so instead, a task is added to Trello as closed (archived), and if a user finds the card, we can give them a little bit of help as to why it is there with the `task_name`, `author`, `file_line` and `file_name`.
 
 This function should **only** print to Stdout the id of the card, unless it is exiting with a non 0 status. If non 0 exit status, the output from the function is given to the user, and a warning that the comment could not be added. It will **not** stop others from being passed to the function or the commit itself.
+
+# Create
+This function is ran as a `git push` is being run by the user. It will be run once for each new task in the task file, and is passed the ID of the new task, and a string in JSON format of task details, i.e.
+```
+nDbVH2fg
+
+{
+  "task_name":  string,
+  "file_name":  string,
+  "file_line":  number,
+  "author":     string,
+  "hash":       string,
+  "branch":     string,
+}
+```
+This can then be used to add a new / update the card with the given ID, with information on where the comment is, and a commit hash and branch, so that it can be found in the remote repository. An example of this can be found [in the Trello plugin](https://github.com/nebloc/Trello-GitdoPlugin/blob/master/getid), where a user can enter a remote link such as [https://github.com/name/project/blob/{HASH}/{file_name}#L{file_line}](https://github.com/nebloc/gitdo/blob/4892f877b299c00220c16f43ce377d1ca45b6a51/commit.go#L55).
+
+# Done
+This is for marking the task as done, when a commit that has removed the task completely, has been pushed to the remote repository. It will be ran at `git push` time, and will be ran once for each ID in the task file that is marked as Done. It is passed a single argument of the tasks ID (i.e. `nDbVH2fg`).
+
+In the Trello example, the function will move the card to the list ID given by the user - probably a 'Done' list, or 'QA'/'Code Review'.
+
+Some more simple task managers, like for the GTD app [Omnifocus](https://www.omnigroup.com/omnifocus), the plugin may opt to just mark it off as [complete](https://github.com/nebloc/Omnifocus-GitdoPlugin/blob/2933ef272d8400a46d264aac03675239830dd973/done#L16).
