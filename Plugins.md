@@ -56,7 +56,7 @@ nDbVH2fg
   "branch":     string,
 }
 ```
-This can then be used to add a new / update the card with the given ID, with information on where the comment is, and a commit hash and branch, so that it can be found in the remote repository. An example of this can be found [in the Trello plugin](https://github.com/nebloc/Trello-GitdoPlugin/blob/master/getid), where a user can enter a remote link such as [https://github.com/name/project/blob/{HASH}/{file_name}#L{file_line}](https://github.com/nebloc/gitdo/blob/4892f877b299c00220c16f43ce377d1ca45b6a51/commit.go#L55).
+This can then be used to add a new / update the card with the given ID, with information on where the comment is, and a commit hash and branch, so that it can be found in the remote repository. An example of this can be found [in the Trello plugin](https://github.com/nebloc/Trello-GitdoPlugin/blob/master/create), where a user can enter a remote link such as [https://github.com/name/project/blob/{HASH}/{file_name}#L{file_line}](https://github.com/nebloc/gitdo/blob/4892f877b299c00220c16f43ce377d1ca45b6a51/commit.go#L55).
 
 # Done
 This is for marking the task as done, when a commit that has removed the task completely, has been pushed to the remote repository. It will be ran at `git push` time, and will be ran once for each ID in the task file that is marked as Done. It is passed a single argument of the tasks ID (i.e. `nDbVH2fg`).
