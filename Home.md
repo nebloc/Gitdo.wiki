@@ -9,4 +9,4 @@ The road map can be found [on Trello](https://trello.com/b/NlUXGlG6/gitdo-develo
 
 ### Sequence Diagrams
 ![Commit](images/sequence_diagram_commit.png)
-![Push](images/sequence_diagram_commit.png)
+![Push](images/sequence_diagram_push.png)
