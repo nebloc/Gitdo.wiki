@@ -13,4 +13,4 @@ Run the command with `./mac_linux_install.sh`. This will create a new hidden dir
 The gitdo executable will be moved to the directory `/usr/local/bin` to be in your path. You can move it from here, as long as you move it to a location that is in your `$PATH`
 
 ## Notice
-The gito directory created is where plugins will be found and ran, so new ones should be placed in their own folder (used as the name) inside the plugins directory. The hooks folder contains the necessary git hooks to run the gitdo commands at different times in the lifecycle. These can be ammended if you wish to add more hook options, just be aware of what gitdo does as to not cause a conflict.
+The gitdo directory created is where plugins will be found and ran, so new ones should be placed in their own folder (used as the name) inside the plugins directory. The hooks folder contains the necessary git hooks to run the gitdo commands at different times in the lifecycle. These can be amended if you wish to add more hook options, just be aware of what gitdo does as to not cause a conflict.
