@@ -40,3 +40,22 @@ It will also copy the Git hook scripts, located in `~/.gitdo/hooks` or `%AppData
 This is what scripting language and command you need for the plugin. The example Trello plugin bundled with Gitdo needs Python 3 (you can check the version with `python -V`) so you would type `python` or `python3` as the interpreter.
 
 This isn't always Python 3, an example of one that uses something else is the (macOS only) [Omnifocus plugin](https://github.com/nebloc/Omnifocus-GitdoPlugin) that uses a javascript variant of AppleScript, and would need `osascript -l JavaScript`
+
+#### Eclipse
+Eclipse IDE seems to ignore what is in the users path, and so to get it to work with the Eclipse Git interface, locations of Gitdo and the interpreter need to be explicit.
+Therefore, the hooks need to be changed 
+```
+# From
+gitdo commit -c
+
+# To
+/usr/local/bin/gitdo commit -c
+```
+and when prompted for the interpreter in the `gitdo init` function
+```
+# Don't use shorthand like
+python3
+
+# Type the path of the executable, e.g.
+/usr/local/Cellar/python3/3.6.5/bin/python3.6
+```
