@@ -4,7 +4,7 @@
 They provide a (hopefully) convenient way to create and move the necessary files needed for Gitdo.
 1. Create a directory in the users home.
 1. Move the plugins and hooks folders to the new directory.
-1. Move the correct executable to either your System32 directory or your /usr/local/bin.
+1. Move the correct executable to either your System32 directory or your /usr/local/bin and rename to "gitdo"(.exe)
 
 ## Windows
 Right click the `windows_install.bat` file and run as admin.
