@@ -1,6 +1,6 @@
 1. Verify your install by running `gitdo --version`
 1. Navigate to the directory you would like to use the tool on with `cd path/to/project`
-1. Ensure it is a git directory by running `git status` - if not initialise with `git init`
+1. Ensure it is a Git directory by running `git status` - if not initialise with `git init`
 1. Run `gitdo init` to start the configuration
 1. Gitdo will print the email associated with your git - `git config user.email`
 1. Choose a plugin from the list given. [more info](#plugins)
@@ -16,7 +16,7 @@ A plugin for Gitdo is a set of functions `setup`, `getid`, `create` and `done`. 
 ```
 on MacOS and Linux, or
 ```
-%UserProfile%\AppData\Roaming\Gitdo
+%UserProfile%\AppData\Roaming\Gitdo\plugins
 ```
 on Windows.
 
@@ -30,7 +30,11 @@ cd ~/.gitdo
 
 git clone https://github.com/nebloc/Trello-GitdoPlugin.git Trello
 ```
-*Gitdo currently does not verify that a plugin is working, or even that it has all of the functions. It will run the setup function when you have ran `gitdo init` giving some indication that the interpreter is correct, but plugin maintenance is not in scope.* 
+*Gitdo currently does not verify that a plugin is working, or even that it has all of the functions. It will run the setup function when you have ran `gitdo init` giving some indication that the interpreter is correct, but plugin maintenance is not in scope.*
+
+#### gitdo init
+The command `gitdo init` will create a folder inside the Git repository for that project (`./.git/gitdo`) where it will store configuration and tasks.
+It will also copy the Git hook scripts, located in `~/.gitdo/hooks` or `%AppData%\Gitdo\hooks`, to the `./.git/hooks` directory, so that they will be executed by Git.
 
 #### Interpreter
 This is what scripting language and command you need for the plugin. The example Trello plugin bundled with Gitdo needs Python 3 (you can check the version with `python -V`) so you would type `python` or `python3` as the interpreter.
