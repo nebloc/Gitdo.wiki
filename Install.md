@@ -1,5 +1,11 @@
 [Download](https://github.com/nebloc/Gitdo/releases) and unzip the latest release, or clone the repository and follow the [build guide](Building)
 
+## What do the install scripts do?
+They provide a (hopefully) convenient way to create and move the necessary files needed for Gitdo.
+1. Create a directory in the users home.
+1. Move the plugins and hooks folders to the new directory.
+1. Move the correct executable to either your System32 directory or your /usr/local/bin.
+
 ## Windows
 Right click the `windows_install.bat` file and run as admin.
 This will copy the two folders to a new directory in your %AppData% path.
