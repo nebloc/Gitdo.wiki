@@ -17,7 +17,7 @@ At the moment Gitdo supports
 
 Only `TODO:` is captured to allow developers to use other keywords freely, e.g. you could use `BUG #381` to reference an task that was captured outside of Gitdo.
 
-Requiring a colon (most of the time) stops the auto generated TODO comments that IDEs insert being captured. Eclipse will create a comment of `// TODO Auto-generated method stub`, for example, and having a million tasks of 'Auto-generated method stub' in Trello is probably not very helpful.
+Requiring a colon (most of the time) stops the auto generated TODO comments that IDEs insert being captured. Eclipse will create a comment of `// TODO Auto-generated method stub`, for example, and having an overwhelming number of 'Auto-generated method stub' cards in Trello is probably not very helpful.
 
 #### Plugins
 A plugin for Gitdo is a set of functions `setup`, `getid`, `create` and `done`. They are given tasks and ID's and act on the API of whichever task manager they are for. They are located in either
