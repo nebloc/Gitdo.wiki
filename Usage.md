@@ -8,6 +8,16 @@
 1. Follow the plugins set up function instructions. Any configuration it asks for should be save inside the `.git/gitdo/plugins/{plugin name}/` directory.
 1. To make changes to the configuration you can either run the `gitdo init` command again (recommended), or edit the configuration files in `.git/gitdo`
 
+#### What is captured?
+![Task annotation diagram](images/TaskAnnotationCaptured.png)
+At the moment Gitdo supports
+* Single line comments only
+* Comments that start `#` or `//`
+* The keyword `TODO:` (note the colon)
+
+Only `TODO:` is captured to allow developers to use other keywords freely, e.g. you could use `BUG #381` to reference an task that was captured outside of Gitdo.
+
+Requiring a colon (most of the time) stops the auto generated TODO comments that IDEs insert being captured. Eclipse will create a comment of `// TODO Auto-generated method stub`, for example, and having a million tasks of 'Auto-generated method stub' in Trello is probably not very helpful.
 
 #### Plugins
 A plugin for Gitdo is a set of functions `setup`, `getid`, `create` and `done`. They are given tasks and ID's and act on the API of whichever task manager they are for. They are located in either
@@ -43,7 +53,7 @@ This isn't always Python 3, an example of one that uses something else is the (m
 
 #### Eclipse
 Eclipse IDE seems to ignore what is in the users path, and so to get it to work with the Eclipse Git interface, locations of Gitdo and the interpreter need to be explicit.
-Therefore, the hooks need to be changed 
+Therefore, the hooks need to be changed
 ```
 # From
 gitdo commit -c
