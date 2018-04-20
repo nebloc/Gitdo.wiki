@@ -27,3 +27,8 @@ $GITDO/
 ```
 vgo install -ldflags "-X main.version=0.0.0-A5-$(git rev-parse --short HEAD)"
 ```
+
+
+### Testing
+Run unit tests using the command `vgo test github.com/nebloc/gitdo/app/...`
+The unit tests need a lot of work at the moment, and do use the temporary directory to create folders with git and hg repositories.
