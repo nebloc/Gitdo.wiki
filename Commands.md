@@ -4,6 +4,7 @@ There are a few commands that are meant to be ran by developers, and not as part
 * init
 * init --with-git (currently broken)
 * destroy
+* force-all
 
 ### List
 This pretty prints the current tasks that are new, and have been found in a commit but not added to the task manager in a Push yet, as well as the ID's of tasks that have been completed, removed from the source code in a commit.
