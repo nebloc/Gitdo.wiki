@@ -50,10 +50,14 @@ No setup required.
 Done
 ```
 
-### Init --with-git (currently broken)
-This is meant to be a flag that makes Gitdo run `git init` on the command line first, however, currently gitdo is checking that the directory is a git directory, and failing when it is not, before the flag is checked.
+### Init --with-vc
+This will initialise a new repository before initialising Gitdo, i.e. `gitdo init --with-vc=Git`.
 
 ### Destroy
 simply deletes the tasks file, meaning none of the new tasks or done tasks will be processed in the next `git push`.
 
 Recommend against doing this, and the command is mostly there for testing purposes.
+
+
+### Force-all (Git only - mercurial not supported)
+Is for adding existing codebases to the task manager. It will start a new branch called `gitdo/taggingall`, read through all the files that are tracked by Git, and attempt to tag and upload them the same as in a commit.
