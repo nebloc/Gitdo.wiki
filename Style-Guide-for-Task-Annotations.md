@@ -1,4 +1,3 @@
-# Style Guide for Task Annotations
 Often, when the language itself is not strict (i.e. Golang), development teams will have style guides to keep consistency in a product. An example of this can be found in [this repository](https://github.com/google/styleguide) of Google’s open-sourced style guides. Although style guides cover how to write comments for code ([see here](https://github.com/google/styleguide/blob/gh-pages/objcguide.md#comments)), they do not cover writing task annotations. 
 I believe this should be added for developers to better understand the tasks they refer to, and allow for further and better development of programming tools.
 
