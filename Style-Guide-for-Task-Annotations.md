@@ -7,7 +7,6 @@ I believe this should be added for developers to better understand the tasks the
 - Should not be complicated to the point where a developer has to stop and look it up.
 - Should contain explicit ways of including metadata that can be understood by anyone with the style guide. Data such as, the target code, the author, the intended reader, etc.
 
-- - - -
 ## Example
 #### Bad 
 `// TODO clean up` 
@@ -20,11 +19,10 @@ I believe this should be added for developers to better understand the tasks the
 #### Good
 `// TODO(!bradfitz): refactor Foo() for new bar specification`
 * If explicit in style guide, bradfitz will be author or target. -> suggesting target as the author is already captured and found easily with `git blame`.
-* `!` shows importance of task, see [Importance] section.
+* `!` shows importance of task, see [Importance](#importance) section.
 * Know which part of the source code it is addressing, or at least a good clue.
 * We know exactly what needs to be done and why it needs to be done. 
 
-- - - -
 # Importance
 Suggestions
 
